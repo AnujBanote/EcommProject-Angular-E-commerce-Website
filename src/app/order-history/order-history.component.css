@@ -1,0 +1,136 @@
+/* Container Styling */
+.order-history-container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #EAE4D5;
+}
+
+/* Section Heading */
+.heading {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #000000;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* List Layout */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Order Card Design */
+.order-card {
+  border: 1px solid #B6B09F;
+  border-radius: 12px;
+  padding: 1.2rem;
+  background-color: #F2F2F2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Header Info */
+.order-header {
+  margin-bottom: 1rem;
+}
+
+.order-header h3 {
+  font-size: 1.1rem;
+  color: #000000;
+}
+
+.order-header h3 span {
+  font-weight: 600;
+}
+
+/* Order Status */
+.status span {
+  color: #B6B09F;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* Item List */
+.order-body {
+  margin-bottom: 1rem;
+}
+
+.order-items ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each Item Info */
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-info:last-child {
+  border-bottom: none;
+}
+
+.item-info img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Quantity & Price */
+.qty {
+  color: #000000;
+  font-size: 0.9rem;
+}
+
+.price {
+  color: #000000;
+  font-weight: 600;
+}
+
+/* Footer Area */
+.order-footer {
+  margin-top: 1rem;
+  text-align: right;
+}
+
+.total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #000000;
+}
+
+/* No Orders */
+.no-orders {
+  text-align: center;
+  color: #B6B09F;
+  font-size: 1.3rem;
+  padding: 2rem 0;
+}
+
+/* Responsive Fixes */
+@media (max-width: 600px) {
+  .item-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .order-footer {
+    text-align: left;
+  }
+}

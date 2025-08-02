@@ -1,0 +1,68 @@
+<div class="user-auth">
+  <h1>{{ isLoginMode ? 'User Login' : 'User Sign‑up' }}</h1>
+
+  <form
+    #authForm="ngForm"
+    class="common-form"
+    (ngSubmit)="onSubmit(authForm.value)"
+  >
+    <!-- Sign‑up fields -->
+    <ng-container *ngIf="!isLoginMode">
+      <input
+        type="text"
+        class="form-input"
+        placeholder="Enter User Name"
+        name="name"
+        ngModel
+        required
+      >
+      <input
+        type="email"
+        class="form-input"
+        placeholder="Enter User Email"
+        name="email"
+        ngModel
+        required
+      >
+      <input
+        type="password"
+        class="form-input"
+        placeholder="Enter User Password"
+        name="password"
+        ngModel
+        required
+      >
+    </ng-container>
+
+    <!-- Login fields -->
+    <ng-container *ngIf="isLoginMode">
+      <input
+        type="email"
+        class="form-input"
+        placeholder="Enter Your Email"
+        name="email"
+        ngModel
+        required
+      >
+      <input
+        type="password"
+        class="form-input"
+        placeholder="Enter Your Password"
+        name="password"
+        ngModel
+        required
+      >
+    </ng-container>
+
+    <button class="form-button" type="submit">
+      {{ isLoginMode ? 'Login' : 'Sign‑up' }}
+    </button>
+  </form>
+
+  <p class="toggle-text">
+    {{ isLoginMode ? "Don't have an account?" : "Already have an account?" }}
+    <a href="#" (click)="toggleMode(); $event.preventDefault()">
+      {{ isLoginMode ? 'Sign‑up' : 'Login' }}
+    </a>
+  </p>
+</div>

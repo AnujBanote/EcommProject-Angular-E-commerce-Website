@@ -1,0 +1,30 @@
+<div class="order-history">
+  <h2>Your Orders</h2>
+
+  <div *ngIf="orders.length > 0; else noOrders">
+    <div *ngFor="let order of orders" class="order-card">
+      <h3>Order ID: {{ order.id }}</h3>
+      <p><strong>Order Date:</strong> {{ order.orderDate | date:'medium' }}</p>
+      <p><strong>Status:</strong> {{ order.status }}</p>
+      <p><strong>Total Amount:</strong> ₹ {{ order.totalAmount }}</p>
+
+      <h4>Billing Details:</h4>
+      <ul>
+        <li>Name: {{ order.billingDetails.fullName }}</li>
+        <li>Email: {{ order.billingDetails.email }}</li>
+        <li>Address: {{ order.billingDetails.address }}, {{ order.billingDetails.city }} - {{ order.billingDetails.zip }}</li>
+      </ul>
+
+      <h4>Items:</h4>
+      <ul>
+        <li *ngFor="let item of order.items">
+          {{ item.name }} (x{{ item.quantity || 1 }}) - ₹ {{ item.price }}
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <ng-template #noOrders>
+    <p>No orders found.</p>
+  </ng-template>
+</div>

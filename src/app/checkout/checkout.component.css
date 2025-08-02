@@ -1,0 +1,125 @@
+.checkout-page {
+  padding: 40px 15px;
+  background-color: #EAE4D5;
+}
+
+.checkout-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #000000;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+/* Layout */
+.checkout-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.billing-section,
+.summary-section {
+  background: #F2F2F2;
+  border-radius: 10px;
+  padding: 25px;
+  flex: 1 1 300px;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.billing-section:hover,
+.summary-section:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.billing-section h3,
+.summary-section h3 {
+  margin-bottom: 15px;
+  color: #000000;
+  font-size: 1.3rem;
+  border-bottom: 1px solid #B6B09F;
+  padding-bottom: 6px;
+}
+
+/* Form Styling */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #B6B09F;
+  background-color: #F2F2F2;
+  color: #000000;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.form-group-inline {
+  display: flex;
+  gap: 10px;
+}
+
+/* Summary List */
+.summary-section ul {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid #B6B09F;
+  margin-top: 15px;
+}
+
+.summary-section ul li {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-weight: 500;
+  color: #000000;
+}
+
+.summary-section ul li.total {
+  border-top: 1px solid #B6B09F;
+  padding-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* Buttons */
+.form-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #F2F2F2;
+  color: #000000;
+  border: 1px solid #B6B09F;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+
+.form-button:hover {
+  background-color: #B6B09F;
+  color: #000000;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,520 @@
+{
+  "seller": [
+    {
+      "id": "2676",
+      "name": "Aditya",
+      "password": "Adi4656",
+      "email": "adi@gmail.com"
+    },
+    {
+      "id": "ed55",
+      "name": "Anuj",
+      "password": "Anuj5996@",
+      "email": "banoteanuj999@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "d1b6",
+      "name": "Watch",
+      "price": "60000",
+      "category": "Watch",
+      "color": "Black",
+      "description": "Titan Black ",
+      "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg"
+    },
+    {
+      "id": "5620",
+      "name": "IPhone",
+      "price": "60000",
+      "category": "Mobile",
+      "color": "Pink",
+      "description": "IPhone 16",
+      "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823"
+    },
+    {
+      "id": "a831",
+      "name": "Samsung Phone",
+      "price": "600000",
+      "category": "Mobile",
+      "color": "Blue",
+      "description": "Samsung Fold 7",
+      "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg"
+    },
+    {
+      "id": "f976",
+      "name": "Samsung Tv",
+      "price": "60000000",
+      "category": "Tv",
+      "color": "Black",
+      "description": "Samsung Smart TV ",
+      "image": "https://kaydeeelectronics.in/cdn/shop/files/untitled-design-2024-08-05t152903600-66b0a28a46e7c.webp?v=1737196902&width=1946"
+    },
+    {
+      "id": "b7f8",
+      "name": "Fastrack Mens watch",
+      "price": "60000",
+      "category": "Watch",
+      "color": " Gold",
+      "description": "Fastrack Men's Opulence Sun Moon Chronograph Analog Quartz Watch",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR3cEr9heD7ZzZx0IXPeajlU-rhpQs2hH3sESSf_ersrEo2QEfTBIma2VNcYVN0I8KQ9jois03CgFSR0q4sZ2zKmsUbpqvQMZqnB8xcAbyrEkL83XCT91AHJG8"
+    },
+    {
+      "id": "3966",
+      "name": "Noise Halo",
+      "price": "2500",
+      "category": "Watch",
+      "color": "Brown",
+      "description": "Noise Halo watch ",
+      "image": "https://m.media-amazon.com/images/I/71nMbil+9vL._SL1500_.jpg"
+    },
+    {
+      "id": "df56",
+      "name": "NoteBooks",
+      "price": "50",
+      "category": "Books",
+      "color": "Blue",
+      "description": "Classmate Book",
+      "image": "https://s3-pwa-prod.mumzworld.com/media/cGF0aD0lMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGdyUyRnQlMkZ3dGktMjQxMDUwMS1jbGFzc21hdGUtbWFudXNjcmlwdC1ib29rLTE5Mi1wYWdlcy1wYWNrLW9mLTYtYmx1ZS0xNjI5OTk0ODQ2LmpwZyZmaXQ9Y292ZXImd2lkdGg9NjQw/Classmate%20-%20Manuscript%20Book%20192%20Pages%20Pack%20of%206%20Blue.webp"
+    }
+  ],
+  "users": [
+    {
+      "id": "8dd6",
+      "name": "sunita",
+      "email": "sunita@login.com",
+      "password": "sun5996"
+    },
+    {
+      "id": "74b8",
+      "name": "Anuj",
+      "email": "anujbhau999@gmail.com",
+      "password": "Anuj5996"
+    },
+    {
+      "id": "0b64",
+      "name": "Adi",
+      "email": "adi@user.com",
+      "password": "Anuj5996@"
+    },
+    {
+      "id": "f328",
+      "name": "Prachi Sahu",
+      "email": "prachisahu@gmail.com",
+      "password": "Anuj5996"
+    }
+  ],
+  "cart": [],
+  "order": [
+    {
+      "id": "af39",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "a290",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "8dd6",
+          "quantity": 3
+        }
+      ],
+      "totalAmount": 189050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sunita@login.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:07:19.036Z",
+      "status": "Processing"
+    },
+    {
+      "id": "c551",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "4d61",
+          "name": "Hp Laptop",
+          "price": "600000",
+          "category": "Laptop",
+          "color": "White",
+          "description": "Hp Latest Laptop",
+          "image": "https://images-cdn.ubuy.co.in/654a5c0744736a723a6ee010-hp-15-6-fhd-laptop-intel-core.jpg",
+          "productId": "02cd",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "9b59",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "2043",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 2646050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "john@gmail.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:14:18.588Z",
+      "status": "Processing"
+    },
+    {
+      "id": "0555",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "4d61",
+          "name": "Hp Laptop",
+          "price": "600000",
+          "category": "Laptop",
+          "color": "White",
+          "description": "Hp Latest Laptop",
+          "image": "https://images-cdn.ubuy.co.in/654a5c0744736a723a6ee010-hp-15-6-fhd-laptop-intel-core.jpg",
+          "productId": "02cd",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "9b59",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "2043",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 2646050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sgsegseg",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:15:17.940Z",
+      "status": "Processing"
+    },
+    {
+      "id": "ae11",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "9b59",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "2043",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 1386050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sunita@login.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:22:16.269Z",
+      "status": "Processing"
+    },
+    {
+      "id": "646e",
+      "userId": "74b8",
+      "items": [
+        {
+          "id": "2e7d",
+          "name": "Acer Nitro Laptop",
+          "price": "750000",
+          "category": "Laptop",
+          "color": "Black",
+          "description": "Acer Laptop",
+          "image": "https://m.media-amazon.com/images/I/71ZY6xyeV4L._AC_UF1000,1000_QL80_.jpg",
+          "quantity": 1,
+          "productId": "2efe",
+          "userId": "74b8"
+        },
+        {
+          "id": "05b5",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "quantity": 2,
+          "productId": "d1b6",
+          "userId": "74b8"
+        }
+      ],
+      "totalAmount": 913550,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "anujbhau999@gmail.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T16:50:53.782Z",
+      "status": "Processing"
+    },
+    {
+      "id": "6e34",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "acdb",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "8dd6"
+        },
+        {
+          "id": "87db",
+          "name": "Samsung Tv",
+          "price": "60000000",
+          "category": "Tv",
+          "color": "Black",
+          "description": "Samsung Smart TV ",
+          "image": "https://kaydeeelectronics.in/cdn/shop/files/untitled-design-2024-08-05t152903600-66b0a28a46e7c.webp?v=1737196902&width=1946",
+          "productId": "f976",
+          "userId": "8dd6"
+        },
+        {
+          "id": "e095",
+          "name": "Acer Nitro Laptop",
+          "price": "750000",
+          "category": "Laptop",
+          "color": "Black",
+          "description": "Acer Laptop",
+          "image": "https://m.media-amazon.com/images/I/71ZY6xyeV4L._AC_UF1000,1000_QL80_.jpg",
+          "productId": "2efe",
+          "userId": "8dd6"
+        },
+        {
+          "id": "ee4e",
+          "name": "Hp Laptop",
+          "price": "600000",
+          "category": "Laptop",
+          "color": "White",
+          "description": "Hp Latest Laptop",
+          "image": "https://images-cdn.ubuy.co.in/654a5c0744736a723a6ee010-hp-15-6-fhd-laptop-intel-core.jpg",
+          "productId": "02cd",
+          "userId": "8dd6"
+        },
+        {
+          "id": "c539",
+          "name": "Zebronics Headphone",
+          "price": "6000",
+          "category": "Headphone",
+          "color": "White",
+          "description": "Zebronics Silencio 111 Wireless Headphone",
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQdLIMkGHDkLJ0FiD4R1aXLJU5aqsDpGvNs4S81Dd1WA26gQTbhv0oQGTveockI6zi5bTY7Bu6vBAaT80KytVxTgRSfdIeexQ9ZY7YE94xFctLkSetaKIXn",
+          "productId": "af3b",
+          "userId": "8dd6"
+        },
+        {
+          "id": "1875",
+          "name": "Fastrack Mens watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": " Gold",
+          "description": "Fastrack Men's Opulence Sun Moon Chronograph Analog Quartz Watch",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR3cEr9heD7ZzZx0IXPeajlU-rhpQs2hH3sESSf_ersrEo2QEfTBIma2VNcYVN0I8KQ9jois03CgFSR0q4sZ2zKmsUbpqvQMZqnB8xcAbyrEkL83XCT91AHJG8",
+          "productId": "b7f8",
+          "userId": "8dd6"
+        },
+        {
+          "id": "e79b",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6"
+        },
+        {
+          "id": "cf00",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6"
+        }
+      ],
+      "totalAmount": 65242850,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sunita@login.comdddddd",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-23T17:48:18.599Z",
+      "status": "Processing"
+    },
+    {
+      "id": "974b",
+      "userId": "f328",
+      "items": [
+        {
+          "id": "a1e9",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "f328"
+        }
+      ],
+      "totalAmount": 63050,
+      "billingDetails": {
+        "fullName": "XYZ",
+        "email": "banoteanuj999@gmail.com",
+        "address": "Mohan Tulsi Vihar Badlapur W",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-07-11T20:16:58.523Z",
+      "status": "Processing"
+    },
+    {
+      "id": "1a20",
+      "userId": "0b64",
+      "items": [
+        {
+          "id": "6964",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "0b64"
+        },
+        {
+          "id": "4750",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "0b64",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 126050,
+      "billingDetails": {
+        "fullName": "Anuj Anil Banote",
+        "email": "banoteanuj999@gmail.com",
+        "address": "Mohan Tulsi Vihar Badlapur W",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-07-12T07:08:10.113Z",
+      "status": "Processing"
+    },
+    {
+      "id": "3379",
+      "userId": "0b64",
+      "items": [
+        {
+          "id": "3d5f",
+          "name": "Noise Halo",
+          "price": "2500",
+          "category": "Watch",
+          "color": "Brown",
+          "description": "Noise Halo watch ",
+          "image": "https://m.media-amazon.com/images/I/71nMbil+9vL._SL1500_.jpg",
+          "productId": "3966",
+          "userId": "0b64",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 5300,
+      "billingDetails": {
+        "fullName": "Anuj Anil Banote",
+        "email": "banoteanuj999@gmail.com",
+        "address": "Mohan Tulsi Vihar Badlapur W",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-08-02T10:04:51.394Z",
+      "status": "Processing"
+    }
+  ]
+}

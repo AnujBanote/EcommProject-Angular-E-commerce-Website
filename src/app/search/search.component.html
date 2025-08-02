@@ -1,0 +1,28 @@
+<ng-container *ngIf="searchResult.length; else noResults">
+  <div class="search-center" *ngFor="let item of searchResult">
+    <div class="row search-item">
+      <div class="col-sm-3">
+        <a routerLink="/details/{{item.id}}">
+          <img [src]="item.image" alt=" " />
+        </a>
+      </div>
+      <div class="col-sm-8 details">
+        <h6> <a routerLink="/details/{{item.id}}">{{ item.name }} </a></h6>
+        <p><b>Price: {{ item.price }}</b></p>
+        <p>
+          <span>color: {{ item.color }}</span>
+          <span>Category: {{ item.category }}</span>
+        </p>
+        <p>{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</ng-container>
+
+<ng-template #noResults>
+  <div class="search-center">
+    <p class="no-results">
+      No product found for “{{ query }}”
+    </p>
+  </div>
+</ng-template>

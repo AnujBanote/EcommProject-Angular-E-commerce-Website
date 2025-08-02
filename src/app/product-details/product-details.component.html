@@ -1,0 +1,44 @@
+<div class="row product-details" *ngIf="productData">
+  <div class="col-sm-6">
+    <img class="product-image" [src]="productData.image" alt="" />
+  </div>
+  <div class="col-sm-6">
+    <div class="details">
+      <h1>{{ productData.name }}</h1>
+      <h3>Price : {{ productData.price }}</h3>
+      <div>
+        color :
+        <h5
+          [style.backgroundColor]="productData.color"
+          class="product-color"
+        ></h5>
+      </div>
+      <h6>category : {{ productData.category }}</h6>
+      <h6>description : {{ productData.description }}</h6>
+      <button class="form-button" (click)="buyNow()">Buy Now</button>
+
+
+      <!-- Remove when in cart -->
+      <button *ngIf="removeCart" class="form-button" (click)="removeFromCart()">
+        Remove From Cart
+      </button>
+
+      <!-- Add when not in cart -->
+      <button *ngIf="!removeCart" class="form-button" (click)="addToCart()">
+        Add to Cart
+      </button>
+
+      <div class="quantity-group">
+        <button (click)="handleQuantity('min')">-</button>
+        <input type="text" [value]="productQuantity" readonly />
+        <button (click)="handleQuantity('plus')">+</button>
+      </div>
+
+      <!-- ✅ Optional Custom Alert/Notification -->
+      <div *ngIf="showSuccessMessage" class="success-message">
+        ✅ Product added to cart!
+      </div>
+
+    </div>
+  </div>
+</div>

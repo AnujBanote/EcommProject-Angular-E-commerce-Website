@@ -1,0 +1,37 @@
+<div class="cart-page">
+  <h1>Cart Summary</h1>
+
+  <div class="cart-container">
+    <div class="details-section" *ngIf="cartItems.length; else emptyCart">
+      <div class="details" *ngFor="let item of cartItems">
+        <ul>
+          <li><img [src]="item.image" [alt]="item.name" /></li>
+          <li class="product-name">{{ item.name }}</li>
+          <li class="price">₹ {{ item.price }}</li>
+          <li class="quantity">Qty: {{ item.quantity }}</li>
+          <li>
+            <button class="form-button" (click)="removeFromCart(item)">Remove</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <ng-template #emptyCart>
+      <p>Your cart is empty.</p>
+    </ng-template>
+
+    <div class="summary-section" *ngIf="cartItems.length">
+      <div class="summary">
+        <h3>Order Summary</h3>
+        <ul>
+          <li><span>Amount:</span> <span>₹ {{ totalAmount }}</span></li>
+          <li><span>Tax:</span> <span>₹ {{ tax }}</span></li>
+          <li><span>Delivery:</span> <span>₹ {{ delivery }}</span></li>
+          <li><span>Discount:</span> <span>- ₹ {{ discount }}</span></li>
+          <li class="total"><span>Total:</span> <span>₹ {{ grandTotal }}</span></li>
+        </ul>
+        <button (click)="checkout()" class="form-button checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+</div>

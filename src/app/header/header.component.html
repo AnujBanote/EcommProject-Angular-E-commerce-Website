@@ -1,0 +1,55 @@
+<nav class="nav">
+  <h1><a routerLink="/" class="logo">E-comm</a></h1>
+
+  <div *ngIf="menuType === 'default' || menuType === 'user'" class="nav-search">
+    <input
+      type="text"
+      #searchInput
+      (keyup)="searchProduct($event)"
+      (keydown)="handleKeyDown($event)"
+      placeholder="Search Products"
+      autocomplete="off"
+    />
+    <button (click)="submitSearch(searchInput.value)">Search</button>
+
+    <ul *ngIf="suggestions.length" class="suggestions-list" tabindex="0">
+      <li
+        *ngFor="let prod of suggestions; let i = index"
+        [class.active]="i === selectedIndex"
+        (click)="navigateToDetails(prod)"
+      >
+        <img [src]="prod.image" alt="{{ prod.name }}" class="thumbnail-img" />
+        {{ prod.name | titlecase }}
+      </li>
+    </ul>
+  </div>
+
+  <div [ngSwitch]="menuType" class="nav-links">
+
+    <!-- Seller menu -->
+    <ul *ngSwitchCase="'seller'">
+      <li><a routerLink="/seller-add-product" routerLinkActive="active">Add</a></li>
+      <li><a routerLink="/seller-home" routerLinkActive="active">List</a></li>
+      <li><a class="logout-btn" (click)="logout('seller')">Logout</a></li>
+      <li class="seller-name">{{ sellerName | titlecase }}</li>
+    </ul>
+
+    <!-- USER menu -->
+    <ul *ngSwitchCase="'user'">
+      <li><a routerLink="/" routerLinkActive="active">Home</a></li>
+      <li><a routerLink="/order-history" routerLinkActive="active">My Orders</a></li>
+      <li><a routerLink="/cart-page" routerLinkActive="active">Cart ({{ cartItems }})</a></li>
+      <li class="welcome-text">Welcome, {{ userName | titlecase }}</li>
+      <li><a class="logout-btn" (click)="logout('user')">Logout</a></li>
+    </ul>
+
+    <!-- Default guest menu -->
+    <ul *ngSwitchDefault>
+      <li><a routerLink="/seller-auth" routerLinkActive="active">Seller</a></li>
+      <li><a routerLink="/" routerLinkActive="active">Home</a></li>
+      <li><a routerLink="/user-auth" routerLinkActive="active">Login/Sign‑up</a></li>
+      <li><a routerLink="/cart-page" routerLinkActive="active">Cart ({{ cartItems }})</a></li>
+    </ul>
+
+  </div>
+</nav>

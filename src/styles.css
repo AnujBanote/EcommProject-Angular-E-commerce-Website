@@ -1,0 +1,105 @@
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #EAE4D5; /* Warm Cream */
+  color: #000000; /* Black text */
+  margin: 0;
+  padding: 0;
+}
+
+/* Container Wrapper */
+.container {
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+/* Reusable Form Styling */
+.common-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 340px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #F2F2F2;
+  border: 1px solid #B6B09F;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.common-form:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Input Fields */
+.form-input {
+  height: 38px;
+  margin-bottom: 20px;
+  border: 1px solid #B6B09F;
+  padding: 0 15px;
+  font-size: 14px;
+  color: #000000;
+  background-color: #F2F2F2;
+  border-radius: 6px;
+  transition: border 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #000000;
+  outline: none;
+}
+
+/* Buttons */
+.form-button {
+  height: 38px;
+  border: 1px solid #B6B09F;
+  color: #000000;
+  background-color: #B6B09F;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.form-button:hover {
+  background-color: #000000;
+  color: #F2F2F2;
+}
+
+/* Feedback Messages */
+.error-p {
+  color: red;
+  font-weight: 500;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.message-p {
+  color: green;
+  font-weight: 600;
+  margin-top: 5px;
+  text-align: center;
+}
+
+/* Carousel Captions */
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 6px;
+  padding: 10px 15px;
+  color: #F2F2F2;
+  font-size: 1rem;
+}
+
+/* Carousel Arrows */
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+  background-color: #000000;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* Optional: Add smooth transition to carousel caption fade */
+.carousel-caption {
+  transition: opacity 0.4s ease;
+}

@@ -1,0 +1,91 @@
+<div class="checkout-page">
+  <h2>Checkout</h2>
+
+  <div class="checkout-container">
+    <!-- Billing Details Form -->
+    <div class="billing-section">
+      <h3>Billing Details</h3>
+      <form (ngSubmit)="placeOrder()" #checkoutForm="ngForm" novalidate>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input
+            [(ngModel)]="billing.fullName"
+            name="fullName"
+            type="text"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input
+            [(ngModel)]="billing.email"
+            name="email"
+            type="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Address</label>
+          <textarea
+            [(ngModel)]="billing.address"
+            name="address"
+            rows="3"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-group-inline">
+          <div class="form-group">
+            <label>City</label>
+            <input
+              [(ngModel)]="billing.city"
+              name="city"
+              type="text"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label>ZIP Code</label>
+            <input [(ngModel)]="billing.zip" name="zip" type="text" required />
+          </div>
+        </div>
+
+        <button class="form-button" type="submit">Place Order</button>
+      </form>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="summary-section">
+      <h3>Order Summary</h3>
+      <ul>
+        <li>
+          <span>Subtotal:</span> <span>₹ {{ totalAmount }}</span>
+        </li>
+        <li>
+          <span>Tax:</span> <span>₹ {{ tax }}</span>
+        </li>
+        <li>
+          <span>Delivery:</span> <span>₹ {{ delivery }}</span>
+        </li>
+        <li>
+          <span>Discount:</span> <span>- ₹ {{ discount }}</span>
+        </li>
+        <li class="total">
+          <span>Total:</span> <span>₹ {{ grandTotal }}</span>
+        </li>
+        <li>
+          <button
+            *ngIf="orderPlaced"
+            (click)="goToOrders()"
+            class="btn btn-primary mt-2"
+          >
+            View My Orders
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
