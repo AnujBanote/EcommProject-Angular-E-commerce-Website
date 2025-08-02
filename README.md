@@ -86,7 +86,7 @@ Run Unit Tests (Karma):
 
 🖼️ Adding Screenshots to README
 
-![Homepage Carousel](/screenshots/addprod.png)
+![Homepage Carousel](screenshots/addprod.png)
 ![Homepage Trendy Products](screenshots/trendy.png)
 ![Responsive SearchBox on Navbar](screenshots/Nav.png)
 ![Product Info](screenshots/prodinfo.png)
