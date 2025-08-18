@@ -80,22 +80,6 @@ Build for Production:
 Run Unit Tests (Karma):
  ng test
 
-
----
-
-
-🖼️ Adding Screenshots to README
-
-![Homepage Carousel](screenshots/addprod.png)
-![Homepage Trendy Products](screenshots/trendy.png)
-![Responsive SearchBox on Navbar](screenshots/Nav.png)
-![Product Info](screenshots/prodinfo.png)
-![Add Product](screenshots/addprod.png)
-![Product List](screenshots/productlist.png)
-![User Login](screenshots/userlogin.png)
-![Cart Summary](screenshots/cartsummary.png)
-![Orders](screenshots/orderHistory.png)
-
 ---
 
 🌍 Backend API (Mock)
